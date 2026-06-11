@@ -1,0 +1,6 @@
+{
+  "name": "Undertale Battle & Narrative RPG",
+  "description": "An interactive retro RPG combining branching narrative dialogue, character sparing, and fully responsive real-time bullet-hell dodge phase combat with retro synthesizer sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

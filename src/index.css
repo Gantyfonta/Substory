@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "VT323", "Courier New", Courier, monospace;
+  --font-mono: "VT323", "Courier New", Courier, monospace;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Custom animations for fluid layout scrolls */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
